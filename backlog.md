@@ -1,5 +1,4 @@
 ## todo
-* store filesize
 
 ## backlog
 * lbs logging to file
@@ -11,3 +10,4 @@
 * TEST: blob and metadata integrity
 
 ## closed
+* store filesize
