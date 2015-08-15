@@ -1,6 +1,7 @@
 ## todo
 
 ## backlog
+* create devDependency in package.json
 * lbs logging to file
 * sqlite logging to file
 * TEST: deleted blobs/.lbs file
