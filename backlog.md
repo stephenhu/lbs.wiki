@@ -9,6 +9,7 @@
 * customized blobs home, currently only stores to current working directory
 * rsync blobs and sqlite3 file to another server
 * TEST: blob and metadata integrity
+* blob versioning
 
 ## closed
 * store filesize
