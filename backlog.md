@@ -2,7 +2,8 @@
 * store filesize
 
 ## backlog
-* logging to file
+* lbs logging to file
+* sqlite logging to file
 * TEST: deleted blobs/.lbs file
 * delete blob
 * customized blobs home, currently only stores to current working directory
